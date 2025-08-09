@@ -1,0 +1,36 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Image Gallery</h1>
+
+  <div class="filter-buttons">
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('rose')">Rose</button>
+    <button onclick="filterImages('tulip')">Tulip</button>
+    <button onclick="filterImages('daisy')">Daisy</button>
+  </div>
+
+  <div class="gallery">
+    <img src="images/img1.jpg" class="rose" onclick="openLightbox(this.src)" alt="Rose">
+    <img src="images/img2.jpg" class="tulip" onclick="openLightbox(this.src)" alt="Tulip">
+    <img src="images/img3.jpg" class="daisy" onclick="openLightbox(this.src)" alt="Daisy">
+    <img src="images/img4.jpg" class="rose" onclick="openLightbox(this.src)" alt="Rose">
+    <img src="images/img5.jpg" class="tulip" onclick="openLightbox(this.src)" alt="Tulip">
+    <img src="images/img6.jpg" class="daisy" onclick="openLightbox(this.src)" alt="Daisy">
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="" alt="Full View" />
+    <span id="close">&times;</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
